@@ -1,0 +1,10 @@
+# Build context for scripts/docker Dockerfiles: only what the prebuild cross-compiles need.
+*
+!package.json
+!package-lock.json
+!apex/src
+!soql/src
+!sosl/src
+!sflog/src
+!bindings/node/binding.cc
+!scripts/docker/*/compile.sh
